@@ -1,0 +1,32 @@
+## 3. config.yaml
+
+usv:
+  m: 23.0
+  Iz: 1.5
+  Xu: -0.5
+  Yv: -10.0
+  Nr: -1.0
+  Xu_dot: -2.0
+  Yv_dot: -10.0
+  Nr_dot: -1.0
+
+trajectory:
+  default_waypoints: [[0,0], [50,20], [100,0], [150,40], [200,10]]
+
+simulation:
+  dt: 0.1
+  t_max: 120.0
+  disturbance:
+    current_speed: 0.5
+    wind_speed: 1.0
+
+controllers:
+  pid:
+    kp: 1.0
+    ki: 0.1
+    kd: 0.5
+  mlp:
+    hidden_layers: [64, 32]
+    lr: 0.001
+  rl:
+    total_timesteps: 50000
